@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-11-21T14:29:09+00:00",
+  "updated_at": "2026-11-23T17:41:56+00:00",
   "supermarkets": {
     "alimerka": {
       "file": "alimerka.json",
-      "count": 4450,
+      "count": 4443,
       "fresh": true
     },
     "carrefour": {
       "file": "carrefour.json",
-      "count": 1401,
+      "count": 1404,
       "fresh": true
     },
     "dia": {
       "file": "dia.json",
-      "count": 763,
+      "count": 761,
       "fresh": true
     },
     "lidl": {
       "file": "lidl.json",
-      "count": 306,
+      "count": 132,
       "fresh": true
     },
     "mercadona": {
       "file": "mercadona.json",
-      "count": 2908,
+      "count": 2914,
       "fresh": true
     }
   },
-  "total": 9828
+  "total": 9654
 }
