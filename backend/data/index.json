@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-28T15:18:02+00:00",
+  "updated_at": "2026-11-29T15:19:39+00:00",
   "supermarkets": {
     "alimerka": {
       "file": "alimerka.json",
-      "count": 4467,
+      "count": 4468,
       "fresh": true
     },
     "carrefour": {
       "file": "carrefour.json",
-      "count": 1399,
+      "count": 1401,
       "fresh": true
     },
     "dia": {
@@ -23,7 +23,7 @@
     },
     "mercadona": {
       "file": "mercadona.json",
-      "count": 2948,
+      "count": 2945,
       "fresh": true
     }
   },
