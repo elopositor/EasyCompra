@@ -24,6 +24,10 @@ jobs:
           cache: 'pip'
 
       - name: Instalar dependencias
+        env:
+          # camoufox fetch consulta la API de GitHub; sin token, en un runner compartido
+          # se pasa del limite (11-11-2026: 403 rate limit, no se instalo y fallaron Carrefour y Dia)
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install -r backend/requirements.txt
           # Carrefour y Dia van con camoufox (Firefox). Lidl ya no necesita
